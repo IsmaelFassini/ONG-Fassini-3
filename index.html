@@ -10,7 +10,14 @@
     <link rel="stylesheet" href="css/layout.css">
     <link rel="stylesheet" href="css/components.css">    
     <link rel="stylesheet" href="css/navigation.css">
+
+    <script src="./js/main.js" defer></script>
+    <script src="./js/masks.js" defer></script>
     
+    <script src="./js/templates.js" defer></script>
+    <script src="./js/form-logic.js" defer></script>
+    <script src="./js/spa-router.js" defer></script>
+
 </head>
 <body class="site-layout">
     <header class="site-header">
@@ -27,70 +34,61 @@
             <nav class="main-nav">
                 <ul class="nav-list" id="main-nav-list">
                     <li class="nav-item">
-                        <a href="index.html" class="nav-link">Início</a>
-                    </li>
-                    
+                        <a href="#inicio" class="nav-link active">Início</a> </li>
                     <li class="nav-item nav-item-dropdown">
-                        <a href="projetos.html" class="nav-link dropdown-toggle">
+                        <a href="#projetos" class="nav-link dropdown-toggle">
                             Projetos
                             <span class="dropdown-icon" aria-hidden="true">&#9662;</span>
                         </a>
                         <ul class="dropdown-menu">
                             <li class="dropdown-item">
-                                <a href="projetos.html#voluntariado" class="dropdown-link">Seja Voluntário</a>
+                                <a href="#projetos" class="dropdown-link">Seja Voluntário</a>
                             </li>
                             <li class="dropdown-item">
-                                <a href="projetos.html#doar" class="dropdown-link">Faça uma Doação</a>
+                                <a href="#projetos" class="dropdown-link">Faça uma Doação</a>
                             </li>
                         </ul>
                     </li>
-                    
                     <li class="nav-item">
-                        <a href="cadastro.html" class="nav-link">Cadastro</a>
+                        <a href="#cadastro" class="nav-link">Cadastro</a>
                     </li>
-                    
                     <li class="nav-item nav-item-cta">
-                        <a href="cadastro.html" class="btn btn-primary">Quero Ajudar</a>
+                        <a href="#cadastro" class="btn btn-primary">Quero Ajudar</a>
                     </li>
                 </ul>
             </nav>
         </div>
     </header>
 
-    <main>
-        <section id="sobre">
-            <div class="container">
-                <h2>Sobre Nossa Organização</h2>
-                <p>A ONG Fassini se dedica a ajudar crianças e adolescentes em situação de vulnerabilidade. Fundada em 2025, nosso objetivo é criar um impacto positivo e duradouro na comunidade.</p>
-                
-                <picture>
-                    <source media="(max-width: 750px)" srcset="assets/images/equipe-p.jpg" type="image/jpg">
-                    <source media="(max-width: 1050px)" srcset="assets/images/equipe-m.jpg" type="image/jpg">
-                    <img src="assets/images/equipe-g.jpg" alt="Nossa equipe" class="responsive-img">
-                </picture>
-                
-                <p>Acreditamos que com solidariedade e esforço conjunto, podemos transformar realidades. Nossa equipe é composta por profissionais dedicados e voluntários apaixonados que trabalham incansavelmente para alcançar nossos objetivos.</p>
-            </div>
-        </section>
-
-        <section id="contato">
-            <div class="container">
-                <h2>Informações de Contato</h2>
-                <p>Entre em contato conosco para saber mais ou tirar dúvidas.</p>
-                
-                <address>
-                    <strong>Endereço:</strong> Voluntários
-                    da Pátria, 123, Centro, Porto Alegre - RS<br>
-                    <strong>Telefone:</strong> (51) 12345-6789<br>
-                    <strong>E-mail:</strong> <a href="mailto:contato@ongfassini.org">contato@ongfassini.org</a>
-                </address>
-            </div>
-        </section>
-    </main>
-    <footer>
-        <div class="container">
-            <p>&copy; 2025 ONG Fassini. Todos os direitos reservados.</p>
-        </div>
+    <main id="page-content">
+        </main>
+        
+            <footer class="site-footer">
+      <div class="container">
+        <p>&copy; 2025 ONG Fassini. Todos os direitos reservados.</p>
+      </div>
     </footer>
-</body>
+    
+<div class="modal-overlay" id="confirmDeleteModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle-1">
+    
+    <div class="modal-dialog">
+        
+        <header class="modal-header">
+            <h3 class="modal-title" id="modalTitle-1">Confirmar Ação</h3>
+            <button class="modal-close" data-modal-close aria-label="Fechar modal">&times;</button>
+        </header>
+        
+        <div class="modal-body">
+            <p>Você tem certeza que deseja realizar esta ação? Esta operação não pode ser desfeita.</p>
+        </div>
+        
+        <footer class="modal-footer">
+            <button class="btn btn-secondary" data-modal-close>Cancelar</button>
+            <button class="btn btn-danger">Sim, desejo continuar</button>
+        </footer>
+        
+    </div>
+</div>
+
+    </body>
 </html>
